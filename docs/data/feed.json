@@ -1,24 +1,69 @@
 {
-  "generated_at": "2026-12-01T01:37:18.728009+00:00",
+  "generated_at": "2026-12-02T10:33:00.365865+00:00",
   "categories": {
     "Biotech": [
       {
-        "id": "cc3266fbd1af4028",
-        "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-        "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Tue, 01 Dec 2026 00:37:14 +0000",
-        "published_dt": "2026-12-01T00:37:14+00:00",
-        "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night"
+        "id": "0c5394563fb38458",
+        "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+        "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "source": "MIT Technology Review",
+        "published": "Wed, 02 Dec 2026 10:00:00 +0000",
+        "published_dt": "2026-12-02T10:00:00+00:00",
+        "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;"
       },
       {
-        "id": "d21903fd202cdccf",
-        "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
-        "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
+        "id": "33159ed2a38b608e",
+        "title": "STAT+: How Shaq\u2019s company piggybacked onto a $16 million Medicaid contract",
+        "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
         "source": "STAT",
-        "published": "Mon, 30 Nov 2026 22:55:00 +0000",
-        "published_dt": "2026-11-30T22:55:00+00:00",
-        "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago."
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "published_dt": "2026-12-02T09:30:00+00:00",
+        "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work."
+      },
+      {
+        "id": "fc17b2a4c15d54d5",
+        "title": "Opinion: Medical AI benchmarks are a mess. Here\u2019s what should change",
+        "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "published_dt": "2026-12-02T09:30:00+00:00",
+        "summary": "\u201cIn lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,\u201d write Simar Bajaj and Nigam Shah."
+      },
+      {
+        "id": "f4a7091970b36cbd",
+        "title": "Opinion: What the White House gets right about fixing American science",
+        "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "published_dt": "2026-12-02T09:30:00+00:00",
+        "summary": "\u201cRather than being empowered to reimagine the scientific system, we were taught to endure it,\u201d three Ph.D.s write."
+      },
+      {
+        "id": "73096c8d38eb3296",
+        "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+        "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Wed, 02 Dec 2026 09:30:00 +0000",
+        "published_dt": "2026-12-02T09:30:00+00:00",
+        "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement."
+      },
+      {
+        "id": "4901c0ae5718726a",
+        "title": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study",
+        "url": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Wed, 02 Dec 2026 08:37:31 +0000",
+        "published_dt": "2026-12-02T08:37:31+00:00",
+        "summary": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved."
+      },
+      {
+        "id": "9d6298c7d7a56e35",
+        "title": "<a href=\"https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform\" hreflang=\"en\">Johnson &amp; Johnson gets FDA green light for atrial fibrillation treatment platform</a>",
+        "url": "https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 6:36am",
+        "published_dt": "2026-12-01T06:36:00+00:00",
+        "summary": "Johnson &amp; Johnson has picked up FDA approval for its VARIPULSE Pro Platform."
       },
       {
         "id": "d4aa9675094759da",
@@ -39,15 +84,6 @@
         "summary": "Starts of industry-sponsored phase 1 studies have fallen amid near-record levels of overall clinical trial activity, according to a report by EFPIA and IQVIA."
       },
       {
-        "id": "d0bbcf59c1c84161",
-        "title": "STAT+: BioNTech hires GSK\u2019s top oncology researcher as it tightens focus on cancer drugs",
-        "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Mon, 30 Nov 2026 15:05:28 +0000",
-        "published_dt": "2026-11-30T15:05:28+00:00",
-        "summary": "BioNTech has hired GSK\u2019s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer."
-      },
-      {
         "id": "13f39fbe6b0104f1",
         "title": "<a href=\"https://www.fiercebiotech.com/biotech/fda-issues-noncompliance-letters-biotechs-over-lack-trial-data-reporting\" hreflang=\"en\">FDA issues noncompliance letters to 2 biotechs over lack of trial data reporting</a>",
         "url": "https://www.fiercebiotech.com/biotech/fda-issues-noncompliance-letters-biotechs-over-lack-trial-data-reporting",
@@ -57,31 +93,85 @@
         "summary": "The FDA has issued two biotechs with noncompliance letters for failure to report clinical trial results."
       },
       {
-        "id": "2597f8b79602d44b",
-        "title": "<a href=\"https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance\" hreflang=\"en\">ARM CEO reflects on \u2018wild 12 months\u2019 pushing back on FDA\u2019s shifting gene therapy stance</a>",
-        "url": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
+        "id": "1ec642668fc1f093",
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study\" hreflang=\"en\">Argenx\u2019s Vyvgart follow-up hits goals in muscular disease phase 3 study</a>",
+        "url": "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study",
         "source": "Fierce Biotech",
-        "published": "Nov 24, 2026 2:39am",
-        "published_dt": "2026-11-24T02:39:00+00:00",
-        "summary": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)\u2014which represents over 400 members, including biotechs\u2014was optimistic that cell and gene therapies were high on the government\u2019s agenda."
+        "published": "Dec 2, 2026 4:51am",
+        "published_dt": "2026-12-02T04:51:00+00:00",
+        "summary": "Argenx\u2019s attempts to bring another drug to market in the wake of its blockbuster Vyvgart came one step closer as the biopharma unveiled a phase 3 win for its muscular disease therapy."
       },
       {
-        "id": "8443c03b15ba3100",
-        "title": "STAT+: Pharmalittle: We\u2019re reading about trust in clinical trials, Democrats and Trump\u2019s MFN plan, and more",
-        "url": "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss",
+        "id": "0a538968ce18d19d",
+        "title": "STAT+: What to know about RFK Jr.\u2019s new picks to lead the FDA",
+        "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
         "source": "STAT",
-        "published": "Mon, 30 Nov 2026 14:30:26 +0000",
-        "published_dt": "2026-11-30T14:30:26+00:00",
-        "summary": "Drugmakers are taking seriously the possibility that President\u00a0Trump\u00a0and Democrats might agree on requiring them to lower prices"
+        "published": "Tue, 01 Dec 2026 22:31:54 +0000",
+        "published_dt": "2026-12-01T22:31:54+00:00",
+        "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA."
       },
       {
-        "id": "85093e1ebd664099",
-        "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-        "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+        "id": "8cb8338a85a206fa",
+        "title": "STAT+: The FDA\u2019s approach to regulating generative AI in radiology remains an \u2018open question\u2019",
+        "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
         "source": "STAT",
-        "published": "Mon, 30 Nov 2026 13:05:02 +0000",
-        "published_dt": "2026-11-30T13:05:02+00:00",
-        "summary": "Summit Therapeutics said its experimental drug ivonescimab beat Merck\u2019s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China."
+        "published": "Tue, 01 Dec 2026 19:44:05 +0000",
+        "published_dt": "2026-12-01T19:44:05+00:00",
+        "summary": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago."
+      },
+      {
+        "id": "c5a49dba8526ce74",
+        "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
+        "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Tue, 01 Dec 2026 15:27:42 +0000",
+        "published_dt": "2026-12-01T15:27:42+00:00",
+        "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems."
+      },
+      {
+        "id": "d0f59a3b2d49de7e",
+        "title": "STAT+: Pharmalittle: We\u2019re reading about an acting FDA commish, a potential Keytruda rival, and more",
+        "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Tue, 01 Dec 2026 14:23:54 +0000",
+        "published_dt": "2026-12-01T14:23:54+00:00",
+        "summary": "Sara Brenner, a preventive medicine physician and ally of the MAHA movement, has been appointed acting head of the FDA"
+      },
+      {
+        "id": "d3dc76d83e6bb1f1",
+        "title": "STAT+: FDA sees Candel\u2019s prostate cancer data as insufficient",
+        "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Tue, 01 Dec 2026 14:09:06 +0000",
+        "published_dt": "2026-12-01T14:09:06+00:00",
+        "summary": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why."
+      },
+      {
+        "id": "91a23f19590b4361",
+        "title": "<a href=\"https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes\" hreflang=\"en\">IQVIA launches AI model to \u2018identify and mitigate risk\u2019 for speedier clinical trial outcomes</a>",
+        "url": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 1:38pm",
+        "published_dt": "2026-12-01T13:38:00+00:00",
+        "summary": "IQVIA recently launched a new platform to help predict clinical trial outcomes."
+      },
+      {
+        "id": "b6f4546f02f986c5",
+        "title": "<a href=\"https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner\" hreflang=\"en\">MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner</a>",
+        "url": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+        "source": "Fierce Biotech",
+        "published": "Dec 1, 2026 9:24am",
+        "published_dt": "2026-12-01T09:24:00+00:00",
+        "summary": "Sara Brenner, M.D., a MAHA-backed physician who previously served as acting commissioner at the FDA, has been tapped to return to that role as a replacement for Kyle Diamantas."
+      },
+      {
+        "id": "cc3266fbd1af4028",
+        "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+        "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Tue, 01 Dec 2026 00:37:14 +0000",
+        "published_dt": "2026-12-01T00:37:14+00:00",
+        "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night"
       },
       {
         "id": "766cb07f12c8a1f4",
@@ -102,24 +192,6 @@
         "summary": "A bispecific antibody Johnson &amp; Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis."
       },
       {
-        "id": "b9d3c1101d75cc54",
-        "title": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
-        "url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Mon, 30 Nov 2026 09:30:00 +0000",
-        "published_dt": "2026-11-30T09:30:00+00:00",
-        "summary": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?"
-      },
-      {
-        "id": "ac11217517709832",
-        "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-        "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Mon, 30 Nov 2026 09:30:00 +0000",
-        "published_dt": "2026-11-30T09:30:00+00:00",
-        "summary": "FDA\u2019s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya."
-      },
-      {
         "id": "8c3000e5a0fc6d2b",
         "title": "<a href=\"https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock\" hreflang=\"en\">FDA dims Candel\u2019s hopes of prostate cancer drug approval, sinking stock</a>",
         "url": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
@@ -138,15 +210,6 @@
         "summary": "A phase 2 study of Zenas BioPharma\u2019s obexelimab in systemic lupus erythematosus has missed its primary endpoint, denting efforts to broaden the use of the Bristol Myers Squibb-partnered antibody."
       },
       {
-        "id": "8fd0f98e2dce6242",
-        "title": "AI has helped crack the No. 1 problem in math. What now?",
-        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-        "source": "MIT Technology Review",
-        "published": "Mon, 30 Nov 2026 18:19:07 +0000",
-        "published_dt": "2026-11-30T18:19:07+00:00",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;"
-      },
-      {
         "id": "fd41ddcb3a3d1c3f",
         "title": "<a href=\"https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish\" hreflang=\"en\">FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish</a>",
         "url": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
@@ -156,42 +219,6 @@
         "summary": "The FDA has delayed its approval decision for Vertex Pharmaceuticals\u2019 kidney disease treatment povetacicept by three months, although analysts remain bullish about the drug\u2019s prospects."
       },
       {
-        "id": "612e58b732bd9f9a",
-        "title": "STAT+: Medicare Advantage threats, and \u2018shocking\u2019 employer costs",
-        "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Mon, 30 Nov 2026 18:07:18 +0000",
-        "published_dt": "2026-11-30T18:07:18+00:00",
-        "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans."
-      },
-      {
-        "id": "f97ff1bc2dbae842",
-        "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
-        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-        "source": "MIT Technology Review",
-        "published": "Mon, 30 Nov 2026 16:40:30 +0000",
-        "published_dt": "2026-11-30T16:40:30+00:00",
-        "summary": "MIT Technology Review\u00a0Explains:\u00a0Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next.\u00a0You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;"
-      },
-      {
-        "id": "5ecf201ceb3341e9",
-        "title": "Deaths in Congo\u2019s Ebola outbreak reach 6,000 as health workers endure attacks",
-        "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Mon, 30 Nov 2026 16:30:16 +0000",
-        "published_dt": "2026-11-30T16:30:16+00:00",
-        "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation."
-      },
-      {
-        "id": "2bcc0c67fac13efc",
-        "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-        "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Fri, 27 Nov 2026 16:00:54 +0000",
-        "published_dt": "2026-11-27T16:00:54+00:00",
-        "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns."
-      },
-      {
         "id": "b9771eb0afd4fe12",
         "title": "<a href=\"https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m\" hreflang=\"en\">Schr\u00f6dinger acquires sequencing automation outfit Enpicom in \u20ac22M biologics deal</a>",
         "url": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
@@ -199,80 +226,134 @@
         "published": "Nov 25, 2026 9:09am",
         "published_dt": "2026-11-25T09:09:00+00:00",
         "summary": "Computational discovery biotech Schr\u00f6dinger has acquired sequencing automation company Enpicom in an all-cash deal worth \u20ac22 million."
-      },
-      {
-        "id": "e5aad7d67d354d4b",
-        "title": "<a href=\"https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial\" hreflang=\"en\">Finnish biotech delivers durable symptom relief in phase 2 birch pollen allergy trial</a>",
-        "url": "https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial",
-        "source": "Fierce Biotech",
-        "published": "Nov 25, 2026 8:23am",
-        "published_dt": "2026-11-25T08:23:00+00:00",
-        "summary": "A phase 2 trial of Desentum\u2019s birch pollen allergen immunotherapy has hit its primary endpoint, teeing up further study of a short-course medication that could provide a persistent effect."
-      },
-      {
-        "id": "aaf71410c5512e20",
-        "title": "<a href=\"https://www.fiercebiotech.com/medtech/thermo-fisher-scientific-nabs-fda-expanded-use-clearance-exent-analyser-system\" hreflang=\"en\">Thermo Fisher Scientific nabs FDA expanded use clearance for EXENT analyser system</a>",
-        "url": "https://www.fiercebiotech.com/medtech/thermo-fisher-scientific-nabs-fda-expanded-use-clearance-exent-analyser-system",
-        "source": "Fierce Biotech",
-        "published": "Nov 25, 2026 2:04am",
-        "published_dt": "2026-11-25T02:04:00+00:00",
-        "summary": "Thermo Fisher Scientific announced FDA clearance for expanded intended use of its EXENT Analyser with the EXENT GAM Assay."
-      },
-      {
-        "id": "dd66e6faf0745cd6",
-        "title": "<a href=\"https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial\" hreflang=\"en\">DiaMedica shares signs that drug extends pregnancy in fetal growth restriction trial</a>",
-        "url": "https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial",
-        "source": "Fierce Biotech",
-        "published": "Nov 24, 2026 9:34am",
-        "published_dt": "2026-11-24T09:34:00+00:00",
-        "summary": "DiaMedica Therapeutics has shared phase 2 results in severe early-onset fetal growth restriction, reporting that most participants with known delivery dates remained pregnant longer than expected."
       }
     ],
     "Engineering & Aerospace": [
       {
-        "id": "445bda9be86c9045",
-        "title": "Windhoff replaces legacy system with CONTACT Elements PLM",
-        "url": "https://www.engineering.com/windhoff-replaces-legacy-system-with-contact-elements-plm/",
+        "id": "74f8a2c1624d89aa",
+        "title": "AWS previews high-frequency Graviton5 EC2 instances",
+        "url": "https://www.engineering.com/aws-previews-high-frequency-graviton5-ec2-instances/",
         "source": "Engineering.com",
-        "published": "Mon, 30 Nov 2026 11:00:01 +0000",
-        "published_dt": "2026-11-30T11:00:01+00:00",
-        "summary": "<p>The platform will centralize product data, manage manufacturing bills of materials and standardize workflows across departments.</p>\n<p>The post <a href=\"https://www.engineering.com/windhoff-replaces-legacy-system-with-contact-elements-plm/\">Windhoff replaces legacy system with CONTACT Elements PLM</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+        "published": "Wed, 02 Dec 2026 09:07:55 +0000",
+        "published_dt": "2026-12-02T09:07:55+00:00",
+        "summary": "<p>The X9gdz instances target EDA, databases and AI agent workloads, while more than 180,000 AWS customers use Graviton processors.</p>\n<p>The post <a href=\"https://www.engineering.com/aws-previews-high-frequency-graviton5-ec2-instances/\">AWS previews high-frequency Graviton5 EC2 instances</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
       },
       {
-        "id": "67115365b6a7b389",
-        "title": "Ati Robotics uses cloud simulation to validate Sherpa AMR",
-        "url": "https://www.engineering.com/ati-robotics-uses-cloud-simulation-to-validate-sherpa-amr/",
+        "id": "fe2b967b6db3cc0d",
+        "title": "Hexagon named positioning technology partner for Ocean Race 2027",
+        "url": "https://www.engineering.com/hexagon-named-positioning-technology-partner-for-ocean-race-2027/",
         "source": "Engineering.com",
-        "published": "Mon, 30 Nov 2026 15:33:26 +0000",
-        "published_dt": "2026-11-30T15:33:26+00:00",
-        "summary": "<p>The platform supports structural and mechanical checks across US and India teams without traditional simulation infrastructure.</p>\n<p>The post <a href=\"https://www.engineering.com/ati-robotics-uses-cloud-simulation-to-validate-sherpa-amr/\">Ati Robotics uses cloud simulation to validate Sherpa AMR</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+        "published": "Wed, 02 Dec 2026 08:48:06 +0000",
+        "published_dt": "2026-12-02T08:48:06+00:00",
+        "summary": "<p>Its high-precision systems will support fleet tracking, speed measurement and sailor safety across 35,000 nautical miles.</p>\n<p>The post <a href=\"https://www.engineering.com/hexagon-named-positioning-technology-partner-for-ocean-race-2027/\">Hexagon named positioning technology partner for Ocean Race 2027</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
       },
       {
-        "id": "42253ea2dc164612",
-        "title": "Engineering multi-part systems at scale",
-        "url": "https://www.engineering.com/engineering-multi-part-systems-at-scale/",
+        "id": "c2b4757d335b8018",
+        "title": "DigiKey rises to No. 160 on Forbes private companies list",
+        "url": "https://www.engineering.com/digikey-rises-to-no-160-on-forbes-private-companies-list/",
         "source": "Engineering.com",
-        "published": "Mon, 30 Nov 2026 18:45:12 +0000",
-        "published_dt": "2026-11-30T18:45:12+00:00",
-        "summary": "<p>Siemens Designcenter Solid Edge offers Tromink a flexible software integration for engineering large systems must be assembled onsite by customers. </p>\n<p>The post <a href=\"https://www.engineering.com/engineering-multi-part-systems-at-scale/\">Engineering multi-part systems at scale</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+        "published": "Wed, 02 Dec 2026 08:41:38 +0000",
+        "published_dt": "2026-12-02T08:41:38+00:00",
+        "summary": "<p>The company has earned a place on the list for five consecutive years and ranks sixth in the Capital Goods category.</p>\n<p>The post <a href=\"https://www.engineering.com/digikey-rises-to-no-160-on-forbes-private-companies-list/\">DigiKey rises to No. 160 on Forbes private companies list</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
       },
       {
-        "id": "d42f858ed6c27275",
-        "title": "Cosmo Bee to flight-test Honeybee Hall thruster with D-Orbit in 2027",
-        "url": "https://spacenews.com/cosmo-bee-to-flight-test-honeybee-hall-thruster-with-d-orbit-in-2027/",
+        "id": "09e93a9178ac869b",
+        "title": "Accenture and Volkswagen to transform IAV with AI",
+        "url": "https://www.engineering.com/accenture-and-volkswagen-to-transform-iav-with-ai/",
+        "source": "Engineering.com",
+        "published": "Wed, 02 Dec 2026 06:28:47 +0000",
+        "published_dt": "2026-12-02T06:28:47+00:00",
+        "summary": "<p>Accenture will acquire a 70% stake in the German engineering firm, while Volkswagen Group retains 30%.</p>\n<p>The post <a href=\"https://www.engineering.com/accenture-and-volkswagen-to-transform-iav-with-ai/\">Accenture and Volkswagen to transform IAV with AI</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+      },
+      {
+        "id": "21217d375bfcb890",
+        "title": "DARPA tests on-orbit assembly and manufacturing with pair of demos",
+        "url": "https://aerospaceamerica.aiaa.org/darpa-tests-on-orbit-assembly-and-manufacturing-with-pair-of-demos/",
+        "source": "Aerospace America",
+        "published": "Tue, 01 Dec 2026 19:22:42 +0000",
+        "published_dt": "2026-12-01T19:22:42+00:00",
+        "summary": "When NASA\u2019s CRS-25 mission lifted off from Florida on Sunday bound for the International Space Station, its cargo included two skinny silver boxes carrying a DARPA-funded chemistry experiment intended to demonstrate material manufacturing in space. It\u2019s the second and final on-orbit demonstration under DARPA\u2019s NOM4D program, short for Novel Orbital and Moon Manufacturing, Materials and [...]"
+      },
+      {
+        "id": "7ecc621c8031ee62",
+        "title": "Synopsys and NVIDIA expand AI engineering at GTC D.C.",
+        "url": "https://www.engineering.com/synopsys-and-nvidia-expand-ai-engineering-at-gtc-d-c/",
+        "source": "Engineering.com",
+        "published": "Wed, 02 Dec 2026 05:48:41 +0000",
+        "published_dt": "2026-12-02T05:48:41+00:00",
+        "summary": "<p>The collaboration covers agentic AI, digital twins and GPU-accelerated simulation across silicon and systems workflows.</p>\n<p>The post <a href=\"https://www.engineering.com/synopsys-and-nvidia-expand-ai-engineering-at-gtc-d-c/\">Synopsys and NVIDIA expand AI engineering at GTC D.C.</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+      },
+      {
+        "id": "76cbfc606743887c",
+        "title": "binder expands M5 portfolio with field-wireable cable connectors",
+        "url": "https://www.engineering.com/binder-expands-m5-portfolio-with-field-wireable-cable-connectors/",
+        "source": "Engineering.com",
+        "published": "Wed, 02 Dec 2026 05:19:03 +0000",
+        "published_dt": "2026-12-02T05:19:03+00:00",
+        "summary": "<p>The connectors are available in 3- and 4-contact versions with gold-plated contacts, 1 A rated current and 60 V rated voltage.</p>\n<p>The post <a href=\"https://www.engineering.com/binder-expands-m5-portfolio-with-field-wireable-cable-connectors/\">binder expands M5 portfolio with field-wireable cable connectors</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+      },
+      {
+        "id": "852b7aa64c0dad54",
+        "title": "Humanoid Robots Expand in Semiconductor Manufacturing",
+        "url": "https://www.engineering.com/humanoid-robots-expand-in-semiconductor-manufacturing/",
+        "source": "Engineering.com",
+        "published": "Tue, 01 Dec 2026 22:23:14 +0000",
+        "published_dt": "2026-12-01T22:23:14+00:00",
+        "summary": "<p>This episode of On the Floor is brought to you by Mouser. To learn more, visit mouser.com. Semiconductor manufacturing might be the most important single industry in the world today, and in this age of AI and data centers, its impact is growing. Clean room operations in chipmaking are automated with purpose-built equipment but the [&#8230;]</p>\n<p>The post <a href=\"https://www.engineering.com/humanoid-robots-expand-in-semiconductor-manufacturing/\">Humanoid Robots Expand in Semiconductor Manufacturing</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+      },
+      {
+        "id": "d6758ed183623448",
+        "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+        "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
         "source": "SpaceNews",
-        "published": "Tue, 17 Nov 2026 08:00:00 +0000",
-        "published_dt": "2026-11-17T08:00:00+00:00",
-        "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"1024\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/cosmo-bee-scaled.jpg?fit=1024%2C1024&amp;ssl=1\" width=\"1024\" /></figure>\n<p>Daejeon, Republic of Korea &#8211; October 14, 2026: South Korean space electric propulsion startup Cosmo Bee plans to conduct an in-orbit flight test of its 10 mN-class Honeybee Hall thruster [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/cosmo-bee-to-flight-test-honeybee-hall-thruster-with-d-orbit-in-2027/\">Cosmo Bee to flight-test Honeybee Hall thruster with D-Orbit in 2027</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
+        "published": "Wed, 02 Dec 2026 04:08:48 +0000",
+        "published_dt": "2026-12-02T04:08:48+00:00",
+        "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"1024\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&amp;ssl=1\" width=\"1024\" /></figure>\n<p>TURIN, Italy \u2014 Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/\">Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
       },
       {
-        "id": "a4cf7e600437b8a7",
-        "title": "SpaceNukes Opens Los Alamos Manufacture and Materials Facility to Build Its Next-Generation Space Reactor",
-        "url": "https://spacenews.com/spacenukes-opens-los-alamos-manufacture-and-materials-facility-to-build-its-next-generation-space-reactor/",
+        "id": "65ca4024e53f8da4",
+        "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+        "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
         "source": "SpaceNews",
-        "published": "Mon, 16 Nov 2026 20:00:00 +0000",
-        "published_dt": "2026-11-16T20:00:00+00:00",
-        "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"1021\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/spacenukes-logo-scaled.png?fit=1024%2C1021&amp;ssl=1\" width=\"1024\" /></figure>\n<p>LOS ALAMOS, N.M., Nov. 16, 2026 \u2014 Space Nuclear Power Corp. (SpaceNukes) opened its Manufacture and Materials Development Facility at 150 Central Park Square in Los Alamos on Nov. 13. [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/spacenukes-opens-los-alamos-manufacture-and-materials-facility-to-build-its-next-generation-space-reactor/\">SpaceNukes Opens Los Alamos Manufacture and Materials Facility to Build Its Next-Generation Space Reactor</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
+        "published": "Tue, 01 Dec 2026 15:45:53 +0000",
+        "published_dt": "2026-12-01T15:45:53+00:00",
+        "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"1024\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/osom-logo-square.png?fit=1024%2C1024&amp;ssl=1\" width=\"1024\" /></figure>\n<p>A buyer may spot a supplier&#8217;s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/\">What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
+      },
+      {
+        "id": "5a72828c46984724",
+        "title": "PTC updates Windchill, Codebeamer, Arena and Orbit",
+        "url": "https://www.engineering.com/ptc-updates-windchill-codebeamer-arena-and-orbit/",
+        "source": "Engineering.com",
+        "published": "Tue, 01 Dec 2026 14:44:55 +0000",
+        "published_dt": "2026-12-01T14:44:55+00:00",
+        "summary": "<p>The releases add AI functions for requirements, change records, parts rationalization and asset intelligence.</p>\n<p>The post <a href=\"https://www.engineering.com/ptc-updates-windchill-codebeamer-arena-and-orbit/\">PTC updates Windchill, Codebeamer, Arena and Orbit</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+      },
+      {
+        "id": "4b6b2f0b5519ac8d",
+        "title": "PTC adds AI tools to Creo and Onshape workflows",
+        "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
+        "source": "Engineering.com",
+        "published": "Tue, 01 Dec 2026 14:09:04 +0000",
+        "published_dt": "2026-12-01T14:09:04+00:00",
+        "summary": "<p>New features include model-aware assistance, audit trails and rendering tools for design and PDM tasks.</p>\n<p>The post <a href=\"https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/\">PTC adds AI tools to Creo and Onshape workflows</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+      },
+      {
+        "id": "fcc466c780590b0a",
+        "title": "Siemens adds 600 A DC contactor for grid applications",
+        "url": "https://www.engineering.com/siemens-adds-600-a-dc-contactor-for-grid-applications/",
+        "source": "Engineering.com",
+        "published": "Tue, 01 Dec 2026 13:55:06 +0000",
+        "published_dt": "2026-12-01T13:55:06+00:00",
+        "summary": "<p>The SIRIUS 3QC1 supports bidirectional switching, 150,000 cycles and remote operation at 24 V DC.</p>\n<p>The post <a href=\"https://www.engineering.com/siemens-adds-600-a-dc-contactor-for-grid-applications/\">Siemens adds 600 A DC contactor for grid applications</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
+      },
+      {
+        "id": "35d3392517092eff",
+        "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+        "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+        "source": "SpaceNews",
+        "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+        "published_dt": "2026-12-01T11:00:00+00:00",
+        "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"1024\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&amp;ssl=1\" width=\"734\" /></figure>\n<p>LOS ANGELES, Tuesday, Dec 1st, 2026 &#8211; Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/\">Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
       },
       {
         "id": "e72aa1f82afae54e",
@@ -282,42 +363,6 @@
         "published": "Mon, 30 Nov 2026 14:00:00 +0000",
         "published_dt": "2026-11-30T14:00:00+00:00",
         "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"794\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&amp;ssl=1\" width=\"1024\" /></figure>\n<p>The Spanish company&#8217;s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/\">OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
-      },
-      {
-        "id": "df8d2d17a04e5f73",
-        "title": "ENCY 3.3 adds GPU simulation, nesting and threading updates",
-        "url": "https://www.engineering.com/ency-3-3-adds-gpu-simulation-nesting-and-threading-updates/",
-        "source": "Engineering.com",
-        "published": "Mon, 30 Nov 2026 11:20:24 +0000",
-        "published_dt": "2026-11-30T11:20:24+00:00",
-        "summary": "<p>The update also adds macros for folders of models, editable DXF import, new reporting fields and stability fixes.</p>\n<p>The post <a href=\"https://www.engineering.com/ency-3-3-adds-gpu-simulation-nesting-and-threading-updates/\">ENCY 3.3 adds GPU simulation, nesting and threading updates</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
-      },
-      {
-        "id": "758c336a44c145d3",
-        "title": "SimScale advances agentic engineering with NVIDIA technology",
-        "url": "https://www.engineering.com/simscale-advances-agentic-engineering-with-nvidia-technology/",
-        "source": "Engineering.com",
-        "published": "Mon, 30 Nov 2026 11:10:04 +0000",
-        "published_dt": "2026-11-30T11:10:04+00:00",
-        "summary": "<p>More than 900,000 engineers have accessed its AI agents, with nearly 20,000 agent-run simulations completed since launch.</p>\n<p>The post <a href=\"https://www.engineering.com/simscale-advances-agentic-engineering-with-nvidia-technology/\">SimScale advances agentic engineering with NVIDIA technology</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
-      },
-      {
-        "id": "a891f84fbdc52690",
-        "title": "AKM adopts Siemens software to reduce semiconductor test costs",
-        "url": "https://www.engineering.com/akm-adopts-siemens-software-to-reduce-semiconductor-test-costs/",
-        "source": "Engineering.com",
-        "published": "Mon, 30 Nov 2026 10:52:53 +0000",
-        "published_dt": "2026-11-30T10:52:53+00:00",
-        "summary": "<p>Tessent TestKompress achieved a 54% reduction in test pattern count compared with competing tools in a 22nm design evaluation.</p>\n<p>The post <a href=\"https://www.engineering.com/akm-adopts-siemens-software-to-reduce-semiconductor-test-costs/\">AKM adopts Siemens software to reduce semiconductor test costs</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
-      },
-      {
-        "id": "60faec13fad3bdcd",
-        "title": "Mouser offers Lantronix Open-M 720G and 520G modules",
-        "url": "https://www.engineering.com/mouser-offers-lantronix-open-m-720g-and-520g-modules/",
-        "source": "Engineering.com",
-        "published": "Mon, 30 Nov 2026 10:39:07 +0000",
-        "published_dt": "2026-11-30T10:39:07+00:00",
-        "summary": "<p>The 6nm modules deliver 10 TOPS of AI performance for Edge IoT, industrial automation and vision applications.</p>\n<p>The post <a href=\"https://www.engineering.com/mouser-offers-lantronix-open-m-720g-and-520g-modules/\">Mouser offers Lantronix Open-M 720G and 520G modules</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
       },
       {
         "id": "05df70bbd771648b",
@@ -336,33 +381,6 @@
         "published": "Thu, 26 Nov 2026 17:53:00 +0000",
         "published_dt": "2026-11-26T17:53:00+00:00",
         "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"768\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/space-minds-podcast-space-comm-marhsall-2000-1500.jpg?fit=1024%2C768&amp;ssl=1\" width=\"1024\" /></figure>\n<p>In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/\">The \u2018bare-knuckled\u2019 future of life in space with Tim Marshall</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
-      },
-      {
-        "id": "655293990a68e2d4",
-        "title": "Invisibl Cloud awarded for best use of HPC/AI in the cloud in 2026",
-        "url": "https://www.engineering.com/invisibl-cloud-awarded-for-best-use-of-hpc-ai-in-the-cloud-in-2026/",
-        "source": "Engineering.com",
-        "published": "Wed, 25 Nov 2026 20:40:26 +0000",
-        "published_dt": "2026-11-25T20:40:26+00:00",
-        "summary": "<p>Award recognizes use of Tachyon platform to enable scalable HPC orchestration on AWS. </p>\n<p>The post <a href=\"https://www.engineering.com/invisibl-cloud-awarded-for-best-use-of-hpc-ai-in-the-cloud-in-2026/\">Invisibl Cloud awarded for best use of HPC/AI in the cloud in 2026</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
-      },
-      {
-        "id": "8ceaf88957a1edf2",
-        "title": "Adopt AI without creating your next legacy problem",
-        "url": "https://www.engineering.com/adopt-ai-without-creating-your-next-legacy-problem/",
-        "source": "Engineering.com",
-        "published": "Wed, 25 Nov 2026 18:13:48 +0000",
-        "published_dt": "2026-11-25T18:13:48+00:00",
-        "summary": "<p>How you decide on an AI vendor might end up being your biggest differentiator.</p>\n<p>The post <a href=\"https://www.engineering.com/adopt-ai-without-creating-your-next-legacy-problem/\">Adopt AI without creating your next legacy problem</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
-      },
-      {
-        "id": "b47bc7f5dc33b739",
-        "title": "3D printing powers possibly the fastest RC plane in the world",
-        "url": "https://www.engineering.com/3d-printing-powers-possibly-the-fastest-rc-plane-in-the-world/",
-        "source": "Engineering.com",
-        "published": "Wed, 25 Nov 2026 17:13:58 +0000",
-        "published_dt": "2026-11-25T17:13:58+00:00",
-        "summary": "<p>Georgia Tech student collaborates with Protolabs in attempt to break a world speed record.</p>\n<p>The post <a href=\"https://www.engineering.com/3d-printing-powers-possibly-the-fastest-rc-plane-in-the-world/\">3D printing powers possibly the fastest RC plane in the world</a> appeared first on <a href=\"https://www.engineering.com\">Engineering.com</a>.</p>"
       },
       {
         "id": "85477f196e03d363",
@@ -435,24 +453,6 @@
         "published": "Tue, 17 Nov 2026 17:38:01 +0000",
         "published_dt": "2026-11-17T17:38:01+00:00",
         "summary": "ARLINGTON, Va. \u2014 The command-and-control system for the Trump administration\u2019s planned multilayered missile defense shield has progressed into a test campaign, a Pentagon official overseeing the effort said today. Marcia Holmes, deputy director for Golden Dome, said at an event hosted by the Washington Times that the system is being built by a consortium of [...]"
-      },
-      {
-        "id": "2b6e70187503f74c",
-        "title": "How AI is pushing satellites to evolve",
-        "url": "https://spacenews.com/how-ai-is-pushing-satellites-to-evolve/",
-        "source": "SpaceNews",
-        "published": "Tue, 17 Nov 2026 17:02:33 +0000",
-        "published_dt": "2026-11-17T17:02:33+00:00",
-        "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"768\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/2000-1500-spacenews-space-tech-expo-europe-van-Duijn-scaled.jpg?fit=1024%2C768&amp;ssl=1\" width=\"1024\" /></figure>\n<p>During the first day of Space Tech Expo Europe, SpaceNews\u2019 Mike Gruss sits down with Pieter van Duijn, the chief technology officer of Loft Orbital. They discuss the growing level [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/how-ai-is-pushing-satellites-to-evolve/\">How AI is pushing satellites to evolve</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>"
-      },
-      {
-        "id": "7328f7a451fabf24",
-        "title": "Vulcan launch failure traced to core booster issue, ULA CEO says",
-        "url": "https://aerospaceamerica.aiaa.org/vulcan-launch-failure-traced-to-booster-issue-ula-ceo-says/",
-        "source": "Aerospace America",
-        "published": "Tue, 17 Nov 2026 16:23:58 +0000",
-        "published_dt": "2026-11-17T16:23:58+00:00",
-        "summary": "ARLINGTON, Va. \u2014 United Launch Alliance\u2019s early investigation into Sunday\u2019s Vulcan Centaur failure indicates the root cause was an issue with the rocket\u2019s booster, president and CEO Mark Peller said today. Speaking at an event hosted by the Washington Times, Peller said \u201cwe had a significant shortfall in booster first stage performance\u201d that prevented Vulcan [...]"
       }
     ],
     "Economics": [
@@ -565,13 +565,22 @@
         "summary": "Using a large survey, we provide new evidence on how households use generative AI for macroeconomic information and advice. In a randomized controlled trial, we generate exogenous variation in inflation expectations and in access to a conversation with an AI assistant, allowing us to study how interactions with AI shape behavioral responses to expectations. Respondents mostly ask about their household budgets, and the AI generally recommends cutting back on expenditures. We show that this advice changes how expectations translate into planned and actual spending, so the pass-through from beliefs to actions is malleable. At the same time, the conversation leaves respondents' uncertainty, narratives about inflation, and understanding of economic concepts largely unchanged, pointing to a distinct friction: households may know what will happen without knowing what to do about it."
       },
       {
-        "id": "1b6acb71052cc23e",
-        "title": "Meat is getting more expensive\u2014except pork",
-        "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+        "id": "92c3f3099ff972d0",
+        "title": "China\u2019s communists have too much faith in the stock market",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
         "source": "Finance & economics",
-        "published": "Mon, 30 Nov 2026 19:14:44 +0000",
-        "published_dt": "2026-11-30T19:14:44+00:00",
-        "summary": "Pigs no longer bring home the bacon"
+        "published": "Tue, 01 Dec 2026 20:29:23 +0000",
+        "published_dt": "2026-12-01T20:29:23+00:00",
+        "summary": "They see share prices as a test of their \u201cperformance legitimacy\u201d"
+      },
+      {
+        "id": "d7fa57135fecbaf0",
+        "title": "Youngsters are AI-proofing their future careers",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+        "source": "Finance & economics",
+        "published": "Tue, 01 Dec 2026 19:47:54 +0000",
+        "published_dt": "2026-12-01T19:47:54+00:00",
+        "summary": "Even before the technology disrupts the jobs market, they are changing what they learn"
       },
       {
         "id": "47b815083d163224",
@@ -671,18 +680,18 @@
         "published": "Thu, 05 Nov 2026 10:22:20 +0000",
         "published_dt": "2026-11-05T10:22:20+00:00",
         "summary": "Barriers to commerce are rising\u2014except in technology"
-      },
-      {
-        "id": "a652847d44b8828d",
-        "title": "William Nordhaus, favourite economist of the right and the left",
-        "url": "https://www.economist.com/finance-and-economics/2026/11/05/william-nordhaus-favourite-economist-of-the-right-and-the-left",
-        "source": "Finance & economics",
-        "published": "Thu, 05 Nov 2026 10:17:54 +0000",
-        "published_dt": "2026-11-05T10:17:54+00:00",
-        "summary": "The Nobel-prizewinner was fascinated by what happens when markets fail"
       }
     ],
     "Cross-Disciplinary": [
+      {
+        "id": "0c5394563fb38458",
+        "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+        "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "source": "MIT Technology Review",
+        "published": "Wed, 02 Dec 2026 10:00:00 +0000",
+        "published_dt": "2026-12-02T10:00:00+00:00",
+        "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;"
+      },
       {
         "id": "4d376d20f4febf71",
         "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
@@ -709,24 +718,6 @@
         "published": "Tue, 24 Nov 2026 19:00:01 +0000",
         "published_dt": "2026-11-24T19:00:01+00:00",
         "summary": "<img src=\"https://spectrum.ieee.org/media-library/a-white-middle-aged-business-man-in-glasses-speaking-on-stage.jpg?id=68758370&amp;width=1245&amp;height=700&amp;coordinates=0%2C155%2C0%2C155\" /><br /><br /><p>The trajectory from researcher to top executive at a leading R&amp;D organization doesn\u2019t happen overnight. It took <a href=\"https://www.merl.com/people/avetro\" rel=\"noopener noreferrer\" target=\"_blank\">Anthony Vetro</a> nearly 30 years to climb the corporate ladder at <a href=\"https://www.merl.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Mitsubishi Electric Research Laboratories</a>, in Cambridge, Mass. He joined MERL in 1996, right out of college, and he has worked there ever since.</p><p>Vetro probably is best known for his research in multimedia signal processing, focusing on video compression.</p><h3>Anthony Vetro</h3><br /><p><strong>Employer</strong> </p><p>Mitsubishi Electric Research Laboratories, in Cambridge, Mass.</p>\n<p><strong>Title</strong> </p><p>President and CEO<a href=\"https://www.merl.com/people/avetro\" rel=\"noopener noreferrer\" target=\"_blank\"> </a></p>\n<p><strong>Member grade</strong> </p><p>Fellow</p>\n<p><strong>Alma mater </strong></p><p><strong></strong>Polytechnic Institute of Brooklyn (now New York University\u2019s Tandon engineering school) </p><p>He became an IEEE Fellow in 2011 for his contributions to video coding, three-dimensional television, and multimedia adaptation.</p><p><a href=\"https://www.mitsubishielectric.com/en/\" rel=\"noopener noreferrer\" target=\"_blank\">Mitsubishi Electric</a> has moved away from making televisions. It now focuses on developing systems including ones used for defense, electronics, the energy industry, and space exploration.</p><p>His ascension up the executive ranks began in 2018, when he was named a vice president and director of MERL. In 2023 he was appointed its president and CEO.</p><p>He also works closely with the company\u2019s new U.S.-based innovation facility in Cambridge. And he recently took on a dual role as deputy head of Mitsubishi Electric\u2019s global R&amp;D activities, including in Asia and Europe.</p><p>Vetro credits IEEE with helping him develop his management skills after he served in several <a href=\"https://signalprocessingsociety.org/\" rel=\"noopener noreferrer\" target=\"_blank\">IEEE Signal Processing Society</a> leadership positions. He also learned from his key roles in establishing international <a href=\"https://standards.ieee.org/\" target=\"_blank\">standards</a> for digital image formats and video compression, he says.</p><p>\u201cBetween my IEEE activities, standards work, and some of the business shifts in Mitsubishi Electric, I eventually graduated to more management leadership roles,\u201d he says.</p><h2>A multimedia pioneer</h2><p>Vetro is the son of immigrants. His father came to the United States from Italy and his mother from Sweden when they were both in their early 20s. They settled in New York City, on Staten Island.</p><p>Although neither parent went to college, his father stressed the importance of education to his son at an early age.</p><p>\u201cMy father started in the mailroom and worked his way up to eventually managing communication accounts and infrastructure for large financial companies,\u201d he says. \u201cMy mother worked in banks, first as a teller and later doing bank reconciliation after pursuing some professional certifications.</p><p>\u201cThrough their jobs, they saw people with college degrees getting better positions and promotions, so education was something really ingrained in me.\u201d</p><p>Vetro says he developed a passion for mathematics and engineering in middle school. He was accepted into the <a href=\"https://www.siths.org/\" rel=\"noopener noreferrer\" target=\"_blank\">Staten Island Technical High School</a>, a specialized pre-engineering institution. There he solidified his interest in pursuing a career in the field.</p><p>\u201cA lot of students didn\u2019t know what they wanted to major in at college, but I knew fairly early,\u201d he says.</p><p>He was accepted into the accelerated bachelor\u2019s and master\u2019s engineering degree programs at the Polytechnic Institute of Brooklyn (now <a href=\"https://engineering.nyu.edu/\" rel=\"noopener noreferrer\" target=\"_blank\">New York University\u2019s Tandon engineering school</a>). He began his bachelor\u2019s degree program in 1992 and the master\u2019s program in 1994.</p><p>\u201cAs part of the master\u2019s degree program, I needed to do a thesis,\u201d he says. \u201cI wasn\u2019t sure exactly what it would be on. Soon after taking my first course on image processing, I was certain that was an area I wanted to work in.\u201d</p><p>It was an interesting time, he says, because broadcast television was going through a major transformation, shifting from analog to digital during the early 1990s. It was long before streaming services, he notes.</p><p class=\"pull-quote\"><span>\u201cI feel that industry-level engagement in IEEE is very vital to the organization in maintaining high relevance in the community and fulfilling its mission of fostering technological innovation and excellence for the benefit of humanity.\u201d</span></p><p>\u201cThe idea of being able to come up with compact ways to represent this very rich information was really appealing to me,\u201d he says. \u201cI\u2019m also a visual learner. I liked seeing images, and there was some nice math behind them, too.\u201d</p><p>After he earned both degrees in 1996, Mitsubishi Electric hired him for its technical staff. He conducted research on multimedia signal processing, focusing on video compression.</p><p>\u201cThe opportunity to work on projects around digital TV broadcasting and image processing attracted me,\u201d he says.</p><p>He conducted research in video conferencing, Internet and mobile streaming, and video coding technology, widely used for broadcasting, DVDs, and Blu-ray discs. He developed several technologies including digital TV receivers and displays, surveillance and camera-monitoring systems, automotive equipment, and <a href=\"https://spectrum.ieee.org/3d-printing-space-satellite-antennas\" target=\"_self\">satellite</a> imaging systems.</p><p>Another advantage of joining the company, he says, was that it allowed him to pursue a doctorate in electrical engineering, also from Polytechnic, while working.</p><p>\u201cThat really sealed the deal,\u201d he says. He received the degree in 2001.</p><h2>The road to management</h2><p>After six years as a technical staff member, he was promoted in 2007 to manage the group working on digital video coding, processing, and streaming. Seven years later, Vetro became its deputy director, a top-level management position that he held until 2018.</p><p>\u201cAfter working for about 10 years exclusively on video compression processing technology, there were some shifts in our company\u2019s business. Its overall strategy began to change,\u201d he says, \u201cso I became interested in broadening my experience beyond video.\u201d</p><p>He was asked to lead the lab\u2019s speech and audio team. It was more development-oriented, he says, and focused on vehicle infotainment and <a href=\"https://spectrum.ieee.org/mitsubishi-electrics-ai-can-follow-and-separate-simultaneous-speech\" target=\"_self\">speech interfaces</a> before <a href=\"https://alexa.amazon.com/about\" target=\"_blank\">Alexa</a> and <a href=\"https://www.apple.com/apple-intelligence/\" target=\"_blank\">Siri</a> existed. He pivoted the team\u2019s focus more toward research and established strategic paths tailored to emerging opportunities within the organization. Recognizing emerging trends in sensing and information security, he formed groups that worked on them.</p><h2>Mitsubishi Electric\u2019s first U.S. innovation hub</h2><p>To help spur innovation between Mitsubishi Electric and its U.S. customers, the company in June opened <a href=\"https://us.mitsubishielectric.com/serendie/\" target=\"_blank\">Serendie Street Boston</a>, its first digital transformation hub in the United States. It\u2019s colocated with MERL.</p><p>The new office is modeled after the first Serendie Street collaboration space, which Mitsubishi Electric launched in 2024 in Yokohama, Japan.</p><p>The word <em><em>serendie</em></em> is a combination of <em><em>serendipity</em></em> and <em><em>digital engineering</em></em>, according to the <a href=\"https://www.mitsubishielectric.com/our-stories/serendie/\" target=\"_blank\">company\u2019s website</a>. Serendie is the digital platform designed to foster collaborations between data, people, and technology, it says. The space where people interact to extract ideas from the data is called \u201cthe street.\u201d</p><p>The platform brings together researchers, startups, customers, and partners to identify new products, test them, run pilot programs, and scale them up.</p><p>Vetro says he\u2019s excited about the endeavor.</p><p>\u201cSerendie Street [Boston] aims to strengthen the bridge between our global R&amp;D efforts and real-world industry challenges. The hub is intended to bring our partners and customers together to engage in more cocreation activities, where we listen to their problems and work together to solve them,\u201d he says. \u201cI think the company has come to recognize that we can\u2019t just do it all internally by ourselves.\u201d</p><p>The technologies being worked on include robotics, energy solutions such as integrating <a href=\"https://spectrum.ieee.org/volturnus-floating-offshore-wind-turbine\" target=\"_self\">renewable energy</a> into the grid, and <a href=\"https://spectrum.ieee.org/ai-data-centers\" target=\"_self\">more energy-efficient data center systems</a>.</p><p>The decision to colocate the hub with MERL offices was deliberate, Vetro says.</p><p>\u201cThe area has a very rich ecosystem,\u201d he says. \u201cWe have <a href=\"https://www.harvard.edu/\" target=\"_blank\">Harvard</a>, <a href=\"https://www.mit.edu/\" target=\"_blank\">MIT</a>, and many other universities a stone\u2019s throw away.\u201d</p><h2>Strengthening IEEE\u2019s involvement with industry</h2><p>Vetro joined IEEE in 1992 as a student member during an event the Polytechnic\u2019s student branch was holding. He enjoyed reading the <a href=\"https://potentialsmagazine.ieee.org/\" target=\"_blank\"><em><em>IEEE Potentials</em></em></a><em> </em>student member publication<em> </em>and other periodicals, he says.</p><p>\u201cIn the earliest stages of my career, IEEE was a place where I could attend conferences, read journals, and stay on top of the latest research and trends,\u201d he says. \u201cOver the years, I was able to build a professional network, which has been helpful. That facilitated a lot of research collaboration with university professors attending the conferences.</p><p>\u201cIn more recent years, IEEE has provided a great platform for industry to exhibit thought leadership and discuss real-world problems we\u2019re facing. I think these discussions may have even set some research directions among the academic community.\u201d</p><p>Vetro is an active volunteer for the <a href=\"https://signalprocessingsociety.org/\" target=\"_blank\">IEEE Signal Processing Society</a>. He has chaired several of its technical committees and conferences, and he served as an associate editor for some of its journals.</p><p>He says he\u2019s most proud of establishing the society\u2019s <a href=\"https://signalprocessingsociety.org/our-story/industry-board\" rel=\"noopener noreferrer\" target=\"_blank\">industry board</a> and serving as its inaugural chair. The board formed a <a href=\"https://signalprocessingsociety.org/index.php/career-industry/partner-with-sps\" rel=\"noopener noreferrer\" target=\"_blank\">corporate engagement program</a>, launched the <a href=\"https://signalprocessingsociety.org/career-industry/industry-signals\" rel=\"noopener noreferrer\" target=\"_blank\"><em><em>Industry Signals</em></em></a> newsletter, developed <a href=\"https://signalprocessingsociety.org/education-training/ieee-signal-processing-society-education-program\" rel=\"noopener noreferrer\" target=\"_blank\">short courses</a> tailored to industry, and holds career fairs at the society\u2019s <a href=\"https://signalprocessingsociety.org/events/conferences#whollyowned\" rel=\"noopener noreferrer\" target=\"_blank\">flagship conferences</a>.</p><p>Vetro also had a hand in MERL <a href=\"https://www.ieee.org/about/news/2026/ieee-and-mitsubishi-recognize-two-technical-field-awards\" rel=\"noopener noreferrer\" target=\"_blank\">sponsoring two IEEE technical field awards</a>: the <a href=\"https://corporate-awards.ieee.org/award/ieee-james-l-flanagan-speech-and-audio-processing-award/\" rel=\"noopener noreferrer\" target=\"_blank\">Flanagan Speech and Audio Processing Award</a> and the <a href=\"https://corporate-awards.ieee.org/award/ieee-fourier-award-for-signal-processing/\" rel=\"noopener noreferrer\" target=\"_blank\">Fourier Award for Signal Processing</a>.</p><p>\u201cIndustry-level engagement in IEEE is really very vital to the organization in maintaining its relevance to the community and fulfilling its mission of fostering technological innovation and excellence for the benefit of humanity,\u201d he says.</p>"
-      },
-      {
-        "id": "8fd0f98e2dce6242",
-        "title": "AI has helped crack the No. 1 problem in math. What now?",
-        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-        "source": "MIT Technology Review",
-        "published": "Mon, 30 Nov 2026 18:19:07 +0000",
-        "published_dt": "2026-11-30T18:19:07+00:00",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;"
-      },
-      {
-        "id": "f97ff1bc2dbae842",
-        "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
-        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-        "source": "MIT Technology Review",
-        "published": "Mon, 30 Nov 2026 16:40:30 +0000",
-        "published_dt": "2026-11-30T16:40:30+00:00",
-        "summary": "MIT Technology Review\u00a0Explains:\u00a0Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next.\u00a0You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;"
       },
       {
         "id": "757449b4d91bb153",
@@ -801,13 +792,85 @@
         "summary": "<img src=\"https://spectrum.ieee.org/media-library/an-illustration-of-stylized-people-wearing-business-casual-clothing.webp?id=65257424&amp;width=1245&amp;height=700&amp;coordinates=0%2C112%2C0%2C113\" /><br /><br /><p><em>This article is crossposted from </em>IEEE Spectrum<em>\u2019s careers newsletter. <a href=\"https://engage.ieee.org/Career-Alert-Sign-Up.html\" rel=\"noopener noreferrer\" target=\"_blank\"><em>Sign up now</em></a><em> to get insider tips, expert advice, and practical strategies, <em><em>written i<em>n partnership with tech career development company <a href=\"https://www.parsity.io/\" rel=\"noopener noreferrer\" target=\"_blank\">Parsity</a> and </em></em></em>delivered to your inbox for free!</em></em></p><p><strong>Hard work rarely speaks for itself.</strong></p><p>When I landed my first job as a software engineer, I had a simple plan: Work hard and somebody would notice. Eventually a manager would tap me on the shoulder and hand me a promotion (probably with a nice little speech).</p><p>That plan stalled my career for about five years.</p><p>I switched jobs twice, kept my head down, read a stack of programming books, and sometimes pulled 12-hour days. I was never promoted. At my third job, out of frustration, I started interviewing at other companies and almost immediately got an offer for a senior engineer role.</p><p>So I went back to my job and quit. My team was blindsided. I liked my manager and the people I worked with, and they came back with a counteroffer. Then someone from HR asked me, \u201cWhy didn\u2019t you just ask us?\u201d</p><p>Honestly, it never occurred to me.</p><p>I took the counteroffer and stayed. Three jobs in, I finally got promoted, and all it took was asking (in the most dramatic way possible).</p><p>Today, I would take a different approach. </p><p>Year-end review discussions are a great time to push for a promotion. But at most companies, raises and promotions are largely settled before the formal review conversation happens. If the year-end review is the first time your manager hears you want a promotion, you\u2019re usually too late. </p><p>Now is a great time to start the conversation.</p><h2>Hard work is invisible by default</h2><p>Engineers tend to believe good work speaks for itself. It rarely does. Your manager is juggling a team, a roadmap, and their own boss. They see a fraction of what you do, and the work they don\u2019t see might as well not exist when raises get decided.</p><p><a href=\"https://spectrum.ieee.org/improve-public-speaking-skills\" target=\"_self\">Perception is reality, so you have to shape it.</a> That means learning to brag a little.</p><p>A \u201cbrag document\u201d is a running list of what you accomplished, when, and why it mattered. Add to it every two weeks or once a month, and write each entry so your manager\u2019s manager would understand it.</p><p>Engineers tend to write things like \u201cmigrated the billing service.\u201d A better entry reads \u201cmigrated the billing service, which cut failed payments by 30 percent and unblocked the Q3 pricing launch.\u201d If there\u2019s no number, name who benefited and how.</p><p>Include the work people forget to count, too: handling incidents, mentoring new hires, interviewing candidates, and writing the docs everyone else relies on. If you <a href=\"https://spectrum.ieee.org/best-ai-coding-tools\" target=\"_self\">helped your team adopt AI tools this year,</a> write that down. (It counts as leadership, whether or not anyone called it that.)</p><p>The document does two jobs. It gives you ammunition when you make your case, and it gives your manager something to ctrl + c then ctrl + v when they argue for you in meetings you\u2019ll never attend.</p><h2>Just ask</h2><p>Bragging builds the case. Asking forces action.</p><p>If your goal is a promotion or a raise, you might ask: \u201cWhat would it take for me to get to [the next level] in the next year?\u201d</p><p><a href=\"https://spectrum.ieee.org/from-engineer-to-manager-how-to-cope-with-promotion\" target=\"_self\">A good manager</a> will give you an outline that can turn into a plan. Push for specifics until you have deliverables you can work toward, then send a short recap email so the plan exists somewhere besides your manager\u2019s memory. (Managers change jobs too.)</p><h2>When the answer is \u201cno\u201d</h2><p>Sometimes the answer will still be \u201cnot this year,\u201d and the reason may have nothing to do with you. </p><p>Budgets get frozen, promotion slots get capped, and decisions get made above your manager\u2019s head where even a manager who wants to help can\u2019t.</p><p>Don\u2019t read too much into that. But be honest with yourself, too. Most of the time, a no means there\u2019s something you aren\u2019t doing yet. Find out what it is instead of guessing for five years like I did.</p><p>Asking costs you one slightly awkward conversation. Sitting back and waiting to be noticed can cost you years.</p><p>\u2014Brian</p><h2><a href=\"https://spectrum.ieee.org/ai-generated-scientific-papers\" target=\"_self\">I Used AI to Fake a Scientific Paper. Here\u2019s What Happened</a></h2><p>Don\u2019t try this at home: To better understand the risk AI slop poses to scientific publishing today, <em><em>IEEE Spectrum</em></em> contributor Benjamin Skuse put IEEE\u2019s research integrity checks to the test by submitting two entirely AI-generated papers. \u201cScience has a spam problem. And the spam filter is getting clogged up\u2026\u201d</p><p>Read more <a href=\"https://spectrum.ieee.org/ai-generated-scientific-papers\" target=\"_self\">here</a>. </p><h2><a href=\"https://spectrum.ieee.org/engineers-lobbying-congress\" target=\"_self\">Why Engineers Should Brave Capitol Hill</a></h2><p>Policy change doesn\u2019t just come down to paid lobbyists\u2014lawmakers want to hear from working experts, too. One engineer shares what he learned from his first two visits to Capitol Hill. </p><p>Read more <a href=\"https://spectrum.ieee.org/engineers-lobbying-congress\" target=\"_self\">here</a>. </p><h2><a href=\"https://spectrum.ieee.org/community-college-semiconductors\" target=\"_self\">Community Colleges Put New Workers Into Semiconductor Jobs Fast</a></h2><p>Could community colleges help fill the coming talent shortage in the U.S. semiconductor industry? Alternatives to four-year university degrees are a promising option for the technicians who will be needed to run new fabs. </p><p>Read more <a href=\"https://spectrum.ieee.org/community-college-semiconductors\" target=\"_self\">here</a>. </p>"
       },
       {
-        "id": "f854deacfb967d7b",
-        "title": "IEEE Computer Society Chapter Offers Webinars With Industry Experts",
-        "url": "https://spectrum.ieee.org/ieee-industry-experts-webinar",
+        "id": "e94352a7423aa2ef",
+        "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+        "url": "https://spectrum.ieee.org/erector-set-inventor",
         "source": "IEEE Spectrum",
-        "published": "Tue, 03 Nov 2026 19:00:02 +0000",
-        "published_dt": "2026-11-03T19:00:02+00:00",
-        "summary": "<img src=\"https://spectrum.ieee.org/media-library/illustration-of-people-reaching-out-of-their-computers-to-interact-with-each-other-during-a-video-meeting.jpg?id=68577162&amp;width=1245&amp;height=700&amp;coordinates=0%2C156%2C0%2C157\" /><br /><br /><p>To help engineers <a href=\"https://spectrum.ieee.org/ieee-professional-development-suite\" target=\"_self\">keep up with emerging technologies</a> such as AI, cloud computing, and sustainable infrastructure, and learn how they can be applied in practice, the <a href=\"https://www.computer.org/\" rel=\"noopener noreferrer\" target=\"_blank\">IEEE Computer Society</a>\u2019s <a href=\"https://www.facebook.com/cisieee/\" rel=\"noopener noreferrer\" target=\"_blank\">Central Indiana Chapter</a> recently launched its Tech Talk Series.</p><p>The live webinar series connects IEEE members, undergrad and graduate students, and engineering professionals from <a href=\"https://r4.ieee.org/\" rel=\"noopener noreferrer\" target=\"_blank\">IEEE Region 4</a> with industry practitioners. The monthly sessions have covered <a href=\"https://spectrum.ieee.org/6-guidelines-governing-ai\" target=\"_self\">AI governance</a> and security, agentic systems, and related topics. The sessions featured speakers from <a href=\"https://www.apple.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Apple</a>, software company <a href=\"https://tavant.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Tavant</a>, and cybersecurity concern <a href=\"https://www.zscaler.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Zscaler</a>.</p><p>Upcoming sessions and registration details are available on the <a href=\"https://r4.ieee.org/events/category/virtual-events/month/?tribe-bar-search=Indiana\" rel=\"noopener noreferrer\" target=\"_blank\">IEEE Region 4 virtual events calendar</a>.</p><h2>Technical discussions grounded in engineering</h2><p>Rather than presenting on emerging technologies only at a conceptual level, speakers discussed the design decisions behind specific tools and systems, how the systems are structured, and implementation challenges. They also shared lessons learned from using the tools in their daily work.</p><p>Sessions also include technical walkthroughs and practical examples.</p><p>The live format allows attendees to discuss and compare their approaches when evaluating and implementing new technologies with those used by other organizations.</p><h2>Extending access through a virtual format</h2><p>The organizers chose to make the series virtual so that chapter members and other attendees could participate in technical discussions with engineers from major technology companies and eliminate the need to travel.</p><p>For young professionals, the sessions connect what they\u2019ve learned in a classroom with the realities of the workplace.</p><p class=\"pull-quote\"><span>Technical programs such as the Tech Talk Series give professionals and students access to expertise, help create connections across career levels, and make important engineering discussions available to a broader community.</span></p><p>Attendees learn how practitioners approach projects such as system architecture, reliability, security, governance, and product delivery. For experienced professionals, the talks offer a forum to examine new ways of designing, securing, and operating software systems, and compare technical approaches. They can ask questions relevant to systems being evaluated or deployed within their organization.</p><h2>Examining governed AI agents</h2><p>The most recent webinar, Feeding and Fencing AI Agents: Engineering Governed Agentic Systems on Real-Time Data, featured <a href=\"https://www.linkedin.com/in/gajendrababu\" target=\"_blank\">Gajendra Babu Thokala</a>, a senior engineering leader at Apple in Seattle.</p><p>The IEEE senior member explained how teams can move beyond adding isolated AI features to applications and instead build governed AI-agent systems that use real-time business data to complete multistep business workflows.</p><p>Another recent session, Building AI Native Products: A Playbook for Agentic Systems, explored how products built around AI agents differ from traditional software. It also covered how agentic systems can help users complete multistep tasks and workflows. IEEE Senior Member <a href=\"https://www.linkedin.com/in/sandeep-shivam-51910232/\" target=\"_blank\">Sandeep Shivam</a>, a product and technology leader at Tavant in Dallas, led the webinar.</p><p>Those two sessions illustrate the series\u2019 purpose: helping participants understand what a technology can do and what is required to use it responsibly.</p><h2>Building a continuing technical program</h2><p>Future sessions are being planned on areas including enterprise AI, software reliability, and responsible AI usage. In addition to speakers from technology companies, the chapter also plans to invite speakers from startups, universities, and research organizations.</p><p>Upcoming sessions are expected to cover cloud platforms, enterprise integrations, and the responsible development of AI systems. </p><p>Technical programs such as the Tech Talk Series give professionals and students access to expertise, help create connections across career levels, and make important engineering discussions available to a broader community.</p><p>Undergraduate and graduate students are invited to participate to gain exposure to technical decision-making and challenges encountered in professional engineering environments.</p>"
+        "published": "Tue, 01 Dec 2026 15:00:01 +0000",
+        "published_dt": "2026-12-01T15:00:01+00:00",
+        "summary": "<img src=\"https://spectrum.ieee.org/media-library/black-and-white-photo-of-an-older-white-man-in-a-suit-and-bowtie-posing-with-3-erector-set-structures.jpg?id=68804441&amp;width=1245&amp;height=700&amp;coordinates=0%2C87%2C0%2C87\" /><br /><br /><p>Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures.</p><div class=\"rm-embed embed-media\"></div><p><span>Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science\u2014electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 </span><a href=\"https://spectrum.ieee.org/fun-and-uranium-for-the-whole-family-in-this-1950s-science-kit\" target=\"_self\">Gilbert U-238 Atomic Energy Lab</a><span> included four small jars of uranium ore!</span></p><p class=\"ieee-inbody-related\"><strong>RELATED: </strong><a href=\"https://spectrum.ieee.org/fun-and-uranium-for-the-whole-family-in-this-1950s-science-kit\" target=\"_self\">Fun\u2014and Uranium\u2014for the Whole Family in This 1950s Science Kit<br /> </a></p><p>In 1938, the company began selling model trains under the American Flyer brand. According to the Museum of American Heritage, by 1941 it was the <a href=\"https://www.moah.org/archivedexhibits/112098-022899-building-excitement-a-century-of-construction-toys\" target=\"_blank\">largest toy manufacturer</a> in the world. To diversify its product line, it also made small, non-toy appliances, such as the Polar Cub electric fan and Whirlbeater electric mixer.</p><h2>The technology behind the Gilbert Electric Eye</h2><p>Gilbert wasn\u2019t just a toy magnate. He also loved magic. Indeed, before he became a businessman, he\u2019d worked part-time as a magician while studying medicine at Yale. Graduating in 1909, he opted not to become a doctor and instead founded the Mysto Manufacturing Co. to sell magic sets. (The company was renamed the A.C. Gilbert Co. in 1916.)</p><p>In the 1930s, Gilbert returned to his magical roots with the Gilbert Electric Eye, marketing it as \u201cthe scientific sensation that mystifies everyone.\u201d There was no sorcery involved, of course. The electric eye was a selenium photodetector; when used with some relays, it could control lights, doorbells, and model trains, all without touching them. Just wave a hand in front of the eye to interrupt the simple circuit and presto! the magic of electricity was demonstrated.</p><p class=\"shortcode-media shortcode-media-rebelmouse-image\"> <img alt=\"Color photo of an open metal box containing various electronic components and the words Gilbert Electric Eye on the inside lid.\" class=\"rm-shortcode\" id=\"b8b98\" src=\"https://spectrum.ieee.org/media-library/color-photo-of-an-open-metal-box-containing-various-electronic-components-and-the-words-gilbert-electric-eye-on-the-inside-lid.jpg?id=68804534&amp;width=980\" /> <small class=\"image-media media-caption\">`The Gilbert Electric Eye featured a photodetector that could be used to control a simple circuit. </small><small class=\"image-media media-photo-credit\">Science History Institute</small></p><p>I suspect Gilbert would have called his toy the Magic Eye, except that General Electric already had a line of photoelectric products by that name. Photoelectric cells were gaining traction in manufacturing, architecture, and security systems. In 1926, the <em><em>Journal of the A.I.E.E. </em></em>reported on a <a href=\"https://ieeexplore.ieee.org/document/6537591\" target=\"_blank\">cigar-sorting machine</a> that used a photoelectric detector to grade and sort cigars by color at a rate of 60 cigars per minute. The February 1931 issue of <em><em>Popular Mechanics </em></em>declared the photoelectric cell to be the \u201c\u2018magic eye\u2019 of science,\u201d a boon to restaurant servers because it would open kitchen doors while their arms were laden with dishes.</p><p>In the opening scenes of the 1932 film <a href=\"https://www.imdb.com/title/tt0023074/\" target=\"_blank\"><em><em>Jewel Robbery</em></em></a>, a character named Professor Bauman visits a jewelry store to demonstrate his wondrous new burglar alarm based on a photodetector\u2014\u201dthe most perfect and unusual that has yet been designed by modern science.\u201d But before the system can be tested, a staffer reveals that the shop has already been robbed.</p><h2>The opening of the Gilbert Hall of Science</h2><p class=\"shortcode-media shortcode-media-rebelmouse-image rm-float-left rm-resized-container rm-resized-container-25\" style=\"float: left;\"> <img alt=\"Black and white photo of a triangular intersection in a city with tall office buildings. \" class=\"rm-shortcode\" id=\"1a9b3\" src=\"https://spectrum.ieee.org/media-library/black-and-white-photo-of-a-triangular-intersection-in-a-city-with-tall-office-buildings.jpg?id=68804678&amp;width=980\" /> <small class=\"image-media media-caption\">The Gilbert Hall of Science in New York City showcased the company\u2019s toys. </small><small class=\"image-media media-photo-credit\">Bill Waterson/Alamy</small></p><p> Gilbert had a mind for business and a flair for marketing, building his company from revenues of less than US $10,000 ($370,000 today) in its first year to $20 million ($252 million today) by 1953. On 17 September 1941, he opened the Gilbert Hall of Science at 5th Avenue and 25th Street in New York City and dedicated it to the \u201cBoys of America.\u201d (Sorry, girls. Gilbert was a product of his time.) Staff welcomed about 1,500 children on opening day.</p><p>The Hall of Science wasn\u2019t a museum. It was an Art Deco emporium designed to show off the company\u2019s products and entice children to beg their parents to buy the wonders on display. Small appliances were sold on the fourth floor, but to get there, parents would have had to drag their children past American Flyer model trains running through elaborate dioramas, Erector Set Ferris wheels, and all the wondrous science kits opened up to reveal their contents.</p><p class=\"shortcode-media shortcode-media-rebelmouse-image\"> <img alt=\"Advertisement for the Erector construction kit.\" class=\"rm-shortcode\" id=\"ca81c\" src=\"https://spectrum.ieee.org/media-library/advertisement-for-the-erector-construction-kit.jpg?id=68804964&amp;width=980\" /> <small class=\"image-media media-caption\">The A.C. Gilbert Co. was best known as the maker of the Erector Set. </small><small class=\"image-media media-photo-credit\">Alamy</small></p><p>The company opened satellite Halls of Science in Chicago, Miami, Washington, D.C., and New Haven, Conn., where A.C. Gilbert was headquartered. Department stores were also encouraged to install a mini Gilbert Hall of Science within their toy departments. A marketing booklet claimed \u201cThere\u2019s Sales Magic to the Words \u2018Gilbert Hall of Science\u2019 \u201d (again with that word <em><em>magic</em></em>). For retailers who bought into the idea, Gilbert sold shelving units and display cabinets and suggested clever ways to exhibit the products.</p><h2>Alfred Gilbert was a Renaissance man</h2><p>One of the hallmarks of Gilbert\u2019s life is that he was interested in many different things, and he seemed to be willing to give each of them a try. Besides being a successful businessman, he was a prolific inventor, with more than <a href=\"https://www.eliwhitney.org/gilbert-patents\" target=\"_blank\">150 patents</a> to his name. He\u2019s on my growing list of people who trained in medicine but then decided to pursue engineering (or an engineering-adjacent field) instead; so far my list includes <a href=\"https://spectrum.ieee.org/voltaic-pile-first-battery\" target=\"_self\">Luigi Galvani</a>, <a href=\"https://spectrum.ieee.org/rune-elmqvist\" target=\"_self\">Rune Elmqvist</a>, and <a href=\"https://spectrum.ieee.org/lightning-rod-2671217505\" target=\"_self\">William Snow Harris</a>. And, of course, he was a magician.</p><p>But the most unusual fact I discovered about Gilbert was this: He was a <a href=\"https://worldathletics.org/spikes/news/alfred-carlton-gilbert-pole-vault-pioneer\" target=\"_blank\">pioneering pole vaulter</a>, two-time world record holder, and Olympic gold medalist.</p><p class=\"shortcode-media shortcode-media-rebelmouse-image\"> <img alt=\"Two black and white photos, one showing a young man holding a long pole, and the other showing a pole vaulter clearing a crossbar. \" class=\"rm-shortcode\" id=\"a25be\" src=\"https://spectrum.ieee.org/media-library/two-black-and-white-photos-one-showing-a-young-man-holding-a-long-pole-and-the-other-showing-a-pole-vaulter-clearing-a-crossba.jpg?id=68804863&amp;width=980\" /> <small class=\"image-media media-caption\">Alfred Gilbert competed in the London Olympics in 1908 as a pole vaulter. He was forbidden from using his flexible bamboo pole in the competition but won a gold medal nonetheless.</small><small class=\"image-media media-photo-credit\">Left: Eli Whitney Museum & Workshop; Right: S&amp;G/PA Images/Getty Images</small></p><p>When Gilbert took up pole vaulting, many competitors used poles made of a hardwood like ash or hickory with a 15-centimeter spike on the end. Gilbert favored a more flexible bamboo pole and considered the spike dangerous. Instead, he dug a small hole in the ground in which to plant his pole, effectively inventing the pole vault box. But when he competed in the 1908 London Olympics, officials balked at his equipment and forced him to use a traditional pole without the hole. Gilbert still managed to clear 3.7 meters (12 feet, 2 inches) in the final to win the gold.</p><p>As a university professor, I often find myself reassuring students that the courses they choose or the major they pursue need not define the rest of their lives. Alfred Gilbert is a wonderful reminder that you can embrace many different aspects of your personality to great success. And it never hurts to sprinkle in some magic.</p><p><em>Part of a <a href=\"https://spectrum.ieee.org/collections/past-forward/\" target=\"_self\">continuing series</a> looking at historical artifacts that embrace the boundless potential of technology.</em></p><p><em>An abridged version of this article appears in the December 2026 print issue as \u201cThe Mystery of Electricity Is Revealed.\u201d</em></p><h3>References</h3><br /><p>The <a href=\"https://www.eliwhitney.org/museum/gilbert-project\" target=\"_blank\">Eli Whitney Museum</a> in Hamden, Conn., has a large collection of materials related to the A.C. Gilbert Co., including digital copies of the <a href=\"https://www.eliwhitney.org/gilbert-catalog-archive\" target=\"_blank\">company\u2019s catalogs</a> from 1937 to 1955 and the <a href=\"https://www.eliwhitney.org/jantzer-archive\" target=\"_blank\">Jantzer Archive</a> of scrapbooks from the company\u2019s last few years. An archived version of the museum\u2019s website hosts Steven D. Goldberg\u2019s excellent article \u201c<a href=\"https://web.archive.org/web/20210224142638/https://www.eliwhitney.org/7/museum/-gilbert-project/-man/a-c-gilbert-scientific-toymaker-essays-arts-and-sciences-october-6\" target=\"_blank\">A.C. Gilbert: The Demise of the A.C. Gilbert Company</a>.\u201d</p><p>Dale Smith maintains the <a href=\"https://www.americanflyerdisplays.org/index.htm\" target=\"_blank\">American Flyer Displays & History</a> website. Although primarily focused on Gilbert\u2019s model trains, it also has tons of photographs featuring the Gilbert Halls of Science, promotional displays, and other facets of the A.C. Gilbert Co.</p><p>If you\u2019re looking for a holiday film with an engineering subplot, <a href=\"https://www.imdb.com/title/tt0339343/\" rel=\"noopener noreferrer\" target=\"_blank\"><em><em>The Man Who Saved Christmas</em></em></a><em> </em>is based on A.C. Gilbert and his company\u2019s toy manufacturing during World War I. At the time, the U.S. government was looking into requiring toymakers to shift to military production; a campaign to encourage Americans to \u201cbuy bonds, not toys\u201d was also in the works. Gilbert successfully lobbied against the moves. The movie is not a documentary, though, and it takes some liberties with the historical record.</p>"
+      },
+      {
+        "id": "320e3de2ef368dfe",
+        "title": "Building the next cognitive network",
+        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "source": "MIT Technology Review",
+        "published": "Tue, 01 Dec 2026 15:00:00 +0000",
+        "published_dt": "2026-12-01T15:00:00+00:00",
+        "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;"
+      },
+      {
+        "id": "acb0212dea05aad5",
+        "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+        "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
+        "source": "IEEE Spectrum",
+        "published": "Tue, 01 Dec 2026 14:00:01 +0000",
+        "published_dt": "2026-12-01T14:00:01+00:00",
+        "summary": "<img src=\"https://spectrum.ieee.org/media-library/journalist-in-helmet-and-body-armor-vest-with-camera-talks-to-soldiers-and-local-men-in-street.png?id=68752144&amp;width=1245&amp;height=700&amp;coordinates=0%2C124%2C0%2C125\" /><br /><br /><p>The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&amp;T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson\u2019s novel <em><em>Neuromancer </em></em>gave us language like \u201ccyberspace\u201d and \u201cjacking in\u201d to describe the communications landscape to come.</p><p>It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one afternoon last month, to experience adventures as a journalist. </p><p>He had an idea of what he was getting himself into. He had fallen in love with news and media while spending three years at Brown working at the 20,000-watt campus radio station. </p><p><strong>\u201c</strong>Somewhere around junior year I decided I had to be a journalist,\u201d Zorpette says. \u201cI wanted to write cool stories and talk to cool people, but I also wanted to go out there and see stuff.\u201d While he was working at the CIA, he moonlighted as a freelance writer, honing what would become a craft he practiced over the course of a 43-year career in technology journalism. </p><p>His first freelance assignment from <em><em>IEEE Spectrum</em></em> was a story about aluminum house wiring. Soon after filing that piece, he found out the magazine had an opening for an associate editor covering power and energy. In some ways he was going into the family business: His father, Joseph, spent his entire career at an electric utility in Connecticut, starting as a lineman in the late 1950s. Zorpette himself had worked three summers there as an engineering intern. \u201cI knew the lingo and I understood their problems,\u201d he recalls. \u201cWhen I interviewed people for <em><em>Spectrum</em></em>, I knew what they were talking about.\u201d </p><p>It wasn\u2019t long before Zorpette got the itch to try his hand at other topics. \u201cI was a big scuba diver, so I started pitching stories on underwater technology. Then I got into nuclear technology, civilian first and then military. Another young editor, John Adam, and I, along with one more colleague, did sprawling reports on nuclear arms control, with trips to Los Alamos, Sandia, and Lawrence Berkeley.\u201d He and Adam would go on to win a National Magazine Award for their reporting on \u201c<a href=\"https://ieeexplore.ieee.org/document/127370\" rel=\"noopener noreferrer\" target=\"_blank\">How Iraq Reverse-Engineered the Bomb</a>,\u201d which appeared in the April 1992 issue. </p><p class=\"pull-quote\"><span>\u201cI wanted to write cool stories and talk to cool people, but I also wanted to go out there and see stuff.\u201d </span></p><p>Zorpette spread his wings in the mid-1990s, taking a job as an editor at <em><em>Scientific American</em></em> and around 2000 at the now-defunct <em><em>Red Herring</em></em>. He returned to <em><em>Spectrum</em></em> in 2001, eventually becoming executive editor and globetrotting for stories to far-flung and often dangerous places. His animating quest for adventure took him to two war zones for stories about <a href=\"https://spectrum.ieee.org/reengineering-iraq\" target=\"_self\">electrification</a> and <a href=\"https://spectrum.ieee.org/bomb-squad-diary\" target=\"_self\">counter-IED technology in Iraq</a> and a <a href=\"https://spectrum.ieee.org/reengineering-afghanistan\" target=\"_self\">failed USAID hydroelectric project in Afghanistan</a>. Eventually he made his way to the <a href=\"https://www.youtube.com/watch?v=31_7oEBAhmo\" target=\"_blank\">Amundsen-Scott South Pole</a> station and more recently took <a href=\"https://spectrum.ieee.org/evtol\" target=\"_self\">a test flight in an eVTOL</a>. </p><p>So I was a little surprised when he told me that the article he was proudest of wasn\u2019t an award-winning tech story with a sidebar of danger, but <a href=\"https://spectrum.ieee.org/transistor-history\" target=\"_self\">his piece on the point-contact transistor</a> for <a href=\"https://spectrum.ieee.org/special-reports/the-transistor-at-75/\" target=\"_self\">our special issue</a> celebrating the 75th anniversary of the device in December 2022. </p><p>\u201cI\u2019d assumed I knew how it worked. But midway through my research, I read a summary from the early \u201950s, by a Caltech professor essentially saying the full operation was not yet understood. Even [John] Bardeen\u2019s Nobel lecture didn\u2019t give me the airtight explanation I expected,\u201d says Zorpette. \u201cWe ended up explaining it in more detail than they had in the early \u201950s. I never dreamed I\u2019d get to make that kind of revelation.\u201d</p><p>Zorpette, an IEEE Fellow, is hanging up his ceramic body armor at the end of this month to throw a leg over a bicycle, heading out on the highway, looking for adventure, or whatever comes his way. His retirement marks the end of a glorious era for <em><em>Spectrum</em></em> and the beginning of one for him.</p>"
+      },
+      {
+        "id": "25a081f7c4942494",
+        "title": "The Download: AI\u2019s impacts on cryptography and medicine",
+        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "source": "MIT Technology Review",
+        "published": "Tue, 01 Dec 2026 13:10:00 +0000",
+        "published_dt": "2026-12-01T13:10:00+00:00",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;"
+      },
+      {
+        "id": "904cf2146b7ce6e9",
+        "title": "Securing the enterprise with AI detection and response",
+        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+        "source": "MIT Technology Review",
+        "published": "Tue, 01 Dec 2026 13:00:00 +0000",
+        "published_dt": "2026-12-01T13:00:00+00:00",
+        "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;"
+      },
+      {
+        "id": "8bdcd705ad5aef13",
+        "title": "Raising the stakes for enterprise networks with AI modernization",
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+        "source": "MIT Technology Review",
+        "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+        "published_dt": "2026-12-01T12:00:00+00:00",
+        "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;"
+      },
+      {
+        "id": "c04f8e25793e18c6",
+        "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "source": "MIT Technology Review",
+        "published": "Tue, 01 Dec 2026 10:25:16 +0000",
+        "published_dt": "2026-12-01T10:25:16+00:00",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d breakthrough in encryption, will come as something of a relief to those who&#8230;"
+      },
+      {
+        "id": "8fd0f98e2dce6242",
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "source": "MIT Technology Review",
+        "published": "Mon, 30 Nov 2026 18:19:07 +0000",
+        "published_dt": "2026-11-30T18:19:07+00:00",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;"
+      },
+      {
+        "id": "f97ff1bc2dbae842",
+        "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "source": "MIT Technology Review",
+        "published": "Mon, 30 Nov 2026 16:40:30 +0000",
+        "published_dt": "2026-11-30T16:40:30+00:00",
+        "summary": "MIT Technology Review\u00a0Explains:\u00a0Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next.\u00a0You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;"
       },
       {
         "id": "ea56865ed33c7436",
@@ -828,15 +891,6 @@
         "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;"
       },
       {
-        "id": "f245c59fcef5c278",
-        "title": "AI learns from us. How can we learn from AI?",
-        "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-        "source": "MIT Technology Review",
-        "published": "Mon, 30 Nov 2026 10:00:00 +0000",
-        "published_dt": "2026-11-30T10:00:00+00:00",
-        "summary": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;"
-      },
-      {
         "id": "9cdb1560e63cca20",
         "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
         "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
@@ -853,60 +907,6 @@
         "published": "Sat, 28 Nov 2026 14:00:01 +0000",
         "published_dt": "2026-11-28T14:00:01+00:00",
         "summary": "<img src=\"https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&amp;width=1245&amp;height=700&amp;coordinates=0%2C87%2C0%2C87\" /><br /><br /><div class=\"intro-text\"><strong>I. </strong></div><p>Odysseus asks the oracle:<br /><em>Shortest route to Ithaca?<br />Avoid Cyclops.<br />Avoid Sirens.<br /></em><em>Prefer ferries with Wi-Fi.</em><br />The oracle thinks for three seconds:<br /><em>Recalculating...<br />Thinking...<br /></em><span><em>Would you like a more scenic route?</em></span></p><p><strong>II. </strong></p><p>Odysseus tries again:<br /><em><em>Tell me what lies beyond the known world.</em></em></p><p>The oracle offers twelve sources,<br /><span>three maps, two warnings,<br /></span><span>and one confident island<br /></span><span>that has never existed.</span></p><p>Odysseus mutters to himself:<br /><em><em>Oh Muse, yet again<br /></em></em><em><em>the oracle is hallucinating...</em></em></p><p>The oracle continues:<br /><em><em>Look, I know a special place on Kefalonia,<br /></em></em><em><em>and a few tricks to get you back home.<br /></em></em><em><em>Would you like me to continue?</em></em></p><p><strong>III. </strong></p><p>So Odysseus asks his final question:<br /><em><em>If I can know everything,<br /></em></em><em><em>why do I still need to go?<br /></em></em><em><em>What is the worth of knowledge<br /></em></em><em><em>that has never crossed the salt sea?</em></em></p><p>The oracle pauses.<br /><span>A cursor blinks.<br /></span><span>No answer.</span></p><p>Still <em><em>polytropos</em></em>, Odysseus sets out to sea and shouts:<br /><strong>Who, then, is navigating whom?</strong></p>"
-      },
-      {
-        "id": "e679960bd85036d7",
-        "title": "This ER Doctor Became a Hospital\u2019s First Clinical AI Engineer",
-        "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-        "source": "IEEE Spectrum",
-        "published": "Fri, 27 Nov 2026 14:00:01 +0000",
-        "published_dt": "2026-11-27T14:00:01+00:00",
-        "summary": "<img src=\"https://spectrum.ieee.org/media-library/smiling-man-in-glasses-sits-at-a-desk-surrounded-by-computer-monitors-and-gadgets.png?id=68731256&amp;width=1245&amp;height=700&amp;coordinates=0%2C106%2C0%2C106\" /><br /><br /><p>When Boston Children\u2019s Hospital posted a job listing for a prompt engineer in 2023, <a href=\"https://www.linkedin.com/in/dineshkrai\" rel=\"noopener noreferrer\" target=\"_blank\">Dinesh Rai</a> decided to apply. He didn\u2019t expect to get the job.</p><p>At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context.</p><h3>Dinesh Rai</h3><br /><p><strong></strong><strong>Employer: </strong></p><p>Boston Children\u2019s Hospital</p><p><strong>Occupation: </strong></p><p>Clinical AI Engineer</p><p><strong>Education: </strong></p><p>Bachelor\u2019s degree in supply-chain management and marketing sciences, Rutgers Business School; Doctor of Medicine, Albert Einstein College of Medicine</p><p>It was an unusual role for a hospital, but Rai had an unusual r\u00e9sum\u00e9. While he was trained as an emergency physician, he had also taught himself to code just before entering medical school. After completing a fellowship in clinical informatics\u2014which focuses on the intersection of clinical practice and IT systems\u2014he moved into health technology. </p><p>Boston Children\u2019s brought him on board in August 2023. Three years later, Rai still works there. Prompt engineering, however, <a href=\"https://spectrum.ieee.org/prompt-engineering-is-dead\" target=\"_self\">has become a much less important part of the job</a>.</p><p>When he joined, the expectation was that prompting would become a job in itself. \u201cKnowing how to prompt AI properly was going to be the job function of the future,\u201d says <a href=\"https://research.childrenshospital.org/researchers/john-brownstein\" rel=\"noopener noreferrer\" target=\"_blank\">John Brownstein</a>, chief innovation officer at Boston Children\u2019s.</p><p>Early on, the hospital needed internal expertise about how to begin using AI, Brownstein says. Now, better models have made elaborate prompting less important, so the harder work is building AI into actual health care systems\u2014and determining whether its answers can be trusted. Brownstein says the questions they focus on these days have shifted: \u201cHow do you embed these tools in your day-to-day operations? How do you build agents to manage literally everything that you do?\u201d</p><p>For Rai, that has meant embracing a job broader than the role that brought him to Boston. \u201cI\u2019m more like a clinical AI engineer now,\u201d he says.</p><h2>Between medicine and engineering</h2><p>Rai originally studied business as an undergraduate and began teaching himself to code in 2014 (the same year he entered medical school), as neural networks and image recognition were starting to attract wider attention. He kept building software while training as a doctor. In medical school, for instance, he created a platform called Academius for students to track residency interviews and assemble their rank lists.</p><p>For Rai, the appeal of coding was its scale. In emergency medicine, he could make a direct difference for the individual patient in front of him. Software offered the possibility of building something that thousands of clinicians might use for many more patients.</p><p>His 2021\u201322 informatics fellowship made the possibility of doing that full-time feel real. In 2022, Rai took a job at <a href=\"https://www.linkedin.com/company/pieces-technologies/\" rel=\"noopener noreferrer\" target=\"_blank\">Pieces</a>, a health care AI company, where he led work to bring LLM-based medical summarization into clinical use.</p><p>That meant taking a break from practicing medicine altogether. \u201cStepping away was definitely a hard decision,\u201d Rai says. But he wanted to give the technology work his full attention. He has since reactivated his medical license and hopes to return to clinical practice in some capacity within the next year.</p><p>At Boston Children\u2019s, roughly half his day now looks like an engineer\u2019s: working with developers, writing code, and advancing projects from the technical side. The other half is spent with clinicians, figuring out what they actually need. That combination has become the point of the job. </p><h2>Uncovering \u201cclinical doppelgangers\u201d</h2><p>One project, called <a href=\"https://aws.amazon.com/blogs/industries/clinical-doppelgangers-accelerating-pediatric-insights/\" rel=\"noopener noreferrer\" target=\"_blank\">clinical doppelgangers</a>, is designed to help doctors treating complicated patients find similar cases buried in the hospital\u2019s historical data. Medical guidelines are generally based on large populations, but at a hospital that handles rare and complex diseases, an individual child may not fit neatly into the populations represented in published studies.</p><p>The system is being developed to let clinicians identify previous patients with relevant similarities, examine their trajectories, and see how different interventions turned out. It is not meant to replace randomized clinical trials. Instead, it could provide another source of evidence when a physician is facing a case for which the published literature offers little guidance.</p><p>Projects like that require more than knowing how to ask an LLM the right question. They require understanding what hospital data means, how a clinician will use an answer, and how an AI system can go wrong.</p><p>Rai recently encountered some of those challenges while working on another project with a clinical team and a development team. They were deciding how much of a patient\u2019s medical record to give an AI model when asking it to identify findings relevant to a particular clinical outcome.</p><p class=\"pull-quote\"><span>Better models have made elaborate prompting less important, so the harder work is building AI into actual health care systems.</span></p><p>Both groups initially favored giving the model access to more information, but for different reasons. The developers assumed any data point could be useful. The clinicians assumed the model would recognize irrelevant findings and ignore them.</p><p>Rai saw a problem with both assumptions. Clinically, an abnormal lab result or vital sign is not necessarily relevant to the question being asked. And from a technical perspective, an LLM cannot be counted on to recognize that irrelevance. If the system asks the model whether a given abnormality matters, it may construct a plausible explanation for why it does, even when the record does not support the connection.</p><p>\u201cThat\u2019s where the dual perspective has been valuable,\u201d Rai says, \u201cnot just translating between teams, but recognizing when an approach that looks reasonable from either perspective rests on assumptions we shouldn\u2019t make.\u201d</p><h2>After the prompt</h2><p>In medicine, the challenges surrounding the prompt are now more important than polishing the prompt itself. Is the model\u2019s output consistent with the underlying data? How should its results be evaluated? Will the clinician using it be able to recognize a mistake?</p><p>That also means listening to clinicians\u2019 experience. For the platform Rai\u2019s team built to draft clinical notes, the clinicians who would go on to use the tool reviewed a batch of generated notes before anything was finalized. Someone who had cared for a complicated patient in the cardiac intensive care unit for weeks would catch an error far more easily than someone skimming the chart afterward, Rai says.</p><p>Although <a href=\"https://www.ama-assn.org/practice-management/digital-health/more-80-physicians-use-ai-professionally-ama-survey\" target=\"_blank\">AI adoption in medicine</a> is surging, some health care professionals still have <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12059500/\" target=\"_blank\">concerns about its use</a>. \u201cI think some skepticism is healthy, and we don\u2019t try to talk people out of it,\u201d he says. The team told clinicians up front that it was a generative AI tool meant to support their judgment, not replace their own review of the chart. \u201cPeople trust it more when they\u2019ve seen its mistakes than when we just tell them it\u2019s good.\u201d</p><h2>An evolving career</h2><p>The evolution of Rai\u2019s role reflects how quickly AI-focused jobs can change, so Rai is wary of telling people interested in careers like his to master any particular tool. For people who want hands-on engineering jobs, <a href=\"https://spectrum.ieee.org/adaptable-engineer-core-skills\" target=\"_self\">fundamental programming skills still matter</a>. Some understanding of machine learning is useful, as is experience building and testing systems. But not every clinician who wants to work with AI needs to become a database architect or take a deep dive into algorithms.</p><p>What Rai considers indispensable is domain knowledge. In the medical field, that means understanding how health care workflows operate, how <a href=\"https://spectrum.ieee.org/electronic-health-records\" target=\"_self\">electronic health record data</a> is created, what that data actually represents, and where care breaks down.</p><p>That may be the more durable lesson from a career that briefly carried one of AI\u2019s buzziest job titles. </p><p>\u201cThe value isn\u2019t just knowing how to get an answer from a model,\u201d Rai says. \u201cIt\u2019s knowing what context it needs and whether that context supports the answer we\u2019re asking it to give.\u201d</p>"
-      },
-      {
-        "id": "3cede2654dee0743",
-        "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-        "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-        "source": "MIT Technology Review",
-        "published": "Fri, 27 Nov 2026 13:00:00 +0000",
-        "published_dt": "2026-11-27T13:00:00+00:00",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.&#8230;"
-      },
-      {
-        "id": "6d75abcaa09c9715",
-        "title": "Our 2027 Innovators Under 35 competition is now open",
-        "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-        "source": "MIT Technology Review",
-        "published": "Fri, 27 Nov 2026 10:48:47 +0000",
-        "published_dt": "2026-11-27T10:48:47+00:00",
-        "summary": "Every year, the editors at MIT Technology Review select 35 of the world\u2019s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We\u2019re on the hunt for researchers and founders who are engineering solutions to some of&#8230;"
-      },
-      {
-        "id": "48c14e23af3cbb11",
-        "title": "How cutting-edge prosthetics can help probe the human mind",
-        "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-        "source": "MIT Technology Review",
-        "published": "Fri, 27 Nov 2026 10:00:00 +0000",
-        "published_dt": "2026-11-27T10:00:00+00:00",
-        "summary": "Over the last few weeks, I\u2019ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He\u2019s also taking&#8230;"
-      },
-      {
-        "id": "bdb00a5f99ba8752",
-        "title": "The Download: Better bionic hands and AI\u2019s natural-gas boom",
-        "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-        "source": "MIT Technology Review",
-        "published": "Thu, 26 Nov 2026 13:10:00 +0000",
-        "published_dt": "2026-11-26T13:10:00+00:00",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here\u2014and they can feel Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a few prosthetics. But his latest&#8230;"
-      },
-      {
-        "id": "17476fa0a5cbc031",
-        "title": "The next generation of bionic hands is here\u2014and they can feel",
-        "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-        "source": "MIT Technology Review",
-        "published": "Thu, 26 Nov 2026 09:59:00 +0000",
-        "published_dt": "2026-11-26T09:59:00+00:00",
-        "summary": "Avi Davidson lost his left hand as a teenager. Since then, he\u2019s cycled through a few prosthetics. But his latest is different\u2014it\u2019s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects&#8230;"
       }
     ]
   }
