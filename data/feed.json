@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T04:12:32.081760+00:00",
+  "generated_at": "2026-12-14T03:37:36.081956+00:00",
   "categories": {
     "Biotech": [
       {
-        "id": "3d27151fd5ad407b",
-        "title": "STAT+: At ASH, excitement over Beam\u2019s sickle cell candidate and advances in multiple myeloma",
-        "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+        "id": "0adb3ccee6904319",
+        "title": "STAT+: ASH highlights: Incyte\u2019s \u2018989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+        "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
         "source": "STAT",
-        "published": "Sat, 12 Dec 2026 22:49:42 +0000",
-        "published_dt": "2026-12-12T22:49:42+00:00",
-        "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable."
+        "published": "Sun, 13 Dec 2026 22:03:48 +0000",
+        "published_dt": "2026-12-13T22:03:48+00:00",
+        "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding."
       },
       {
         "id": "64553e86c4ce7ff8",
@@ -28,6 +28,24 @@
         "published": "Fri, 11 Dec 2026 15:39:10 +0000",
         "published_dt": "2026-12-11T15:39:10+00:00",
         "summary": "BioNTech is no longer going to share mRNA technology with its co-founders\u2019 new company Arife, raising questions about what\u2019s next for the startup."
+      },
+      {
+        "id": "19e6fa632efb2007",
+        "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+        "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Sun, 13 Dec 2026 12:00:00 +0000",
+        "published_dt": "2026-12-13T12:00:00+00:00",
+        "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week."
+      },
+      {
+        "id": "3d27151fd5ad407b",
+        "title": "STAT+: At ASH, excitement over Beam\u2019s sickle cell candidate and advances in multiple myeloma",
+        "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+        "source": "STAT",
+        "published": "Sat, 12 Dec 2026 22:49:42 +0000",
+        "published_dt": "2026-12-12T22:49:42+00:00",
+        "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable."
       },
       {
         "id": "40899f20efe6b5bb",
@@ -199,24 +217,6 @@
         "published": "Thu, 10 Dec 2026 22:51:21 +0000",
         "published_dt": "2026-12-10T22:51:21+00:00",
         "summary": "State regulators are pushing major insurers and a hospital system to limit costs."
-      },
-      {
-        "id": "e38194a61f2658be",
-        "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-        "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Thu, 10 Dec 2026 19:00:00 +0000",
-        "published_dt": "2026-12-10T19:00:00+00:00",
-        "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines."
-      },
-      {
-        "id": "239ad120cceb4f39",
-        "title": "STAT+: Warren Buffett called health care an economic \u2018tapeworm.\u2019 He couldn\u2019t stop it",
-        "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-        "source": "STAT",
-        "published": "Thu, 10 Dec 2026 18:06:54 +0000",
-        "published_dt": "2026-12-10T18:06:54+00:00",
-        "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs."
       },
       {
         "id": "c7c4778b48435987",
